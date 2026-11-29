@@ -39,8 +39,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier-plugin-svelte@4.2.0(prettier@3.10.1)(svelte@5.59.2))(prettier@3.10.1)
       proto-tailwindcss-clrs:
-        specifier: 0.0.586
-        version: 0.0.586
+        specifier: 0.0.587
+        version: 0.0.587
       svelte:
         specifier: 5.59.2
         version: 5.59.2
@@ -247,8 +247,8 @@ packages:
     resolution: {integrity: sha512-8zc+h51HxpodKsA7L4PpBNd+9qlrfuUcyUDE5a793BJfN4NZgwk7v9NmrY3ptZ+Sk0+ToigxSzkb47AsEgyizw==}
     engines: {node: '>=20.19.0'}
 
-  caniuse-lite@1.0.30001828:
-    resolution: {integrity: sha512-7MWeT+3DlrpuDybTWHl4Zb1Z80Z1fLLnOXuBjDXebzDVcqnEWUlV8JcbASg8B8BhcW8QT2UiR1KAtzYFIZHZYA==}
+  caniuse-lite@1.0.30001829:
+    resolution: {integrity: sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==}
 
   chalk@5.6.2:
     resolution: {integrity: sha512-7NzBL0rN6fMUW+f7A6Io4h40qQlG+xGmtMxfbnH/K7TAtt8JQWVQK+6g0UXKMeVJoyV5EkkNsErQ8pVD3bLHbA==}
@@ -528,8 +528,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.586:
-    resolution: {integrity: sha512-KeKSXg6hKLr94UpTwESYD2Ml+81V8p2xIEs8lP9/1PU589PAqtUlzZswe1npX+jUe2nOusIqxnBrhjQdo7NsVg==}
+  proto-tailwindcss-clrs@0.0.587:
+    resolution: {integrity: sha512-jxDVZDD7DabrsBB7UANftJMc7vAUFgXFpeScYk4qWwx4NgZ241dXAsz1JbjKFfJbbDmrYu4fJPyYy30sOMHvLg==}
     engines: {node: '>=18'}
 
   quansync@1.0.0:
@@ -790,7 +790,7 @@ snapshots:
   autoprefixer@10.7.1(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.6
-      caniuse-lite: 1.0.30001828
+      caniuse-lite: 1.0.30001829
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.34
@@ -803,7 +803,7 @@ snapshots:
   browserslist@4.29.6:
     dependencies:
       baseline-browser-mapping: 2.11.40
-      caniuse-lite: 1.0.30001828
+      caniuse-lite: 1.0.30001829
       electron-to-chromium: 1.5.495
       node-releases: 2.0.66
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
@@ -822,7 +822,7 @@ snapshots:
 
   cac@7.1.1: {}
 
-  caniuse-lite@1.0.30001828: {}
+  caniuse-lite@1.0.30001829: {}
 
   chalk@5.6.2: {}
 
@@ -981,7 +981,7 @@ snapshots:
 
   prettier@3.10.1: {}
 
-  proto-tailwindcss-clrs@0.0.586: {}
+  proto-tailwindcss-clrs@0.0.587: {}
 
   quansync@1.0.0: {}
 
