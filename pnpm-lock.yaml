@@ -10,7 +10,7 @@ importers:
     devDependencies:
       '@sveltejs/vite-plugin-svelte':
         specifier: 7.3.3
-        version: 7.3.3(svelte@5.60.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.60.2)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
       autoprefixer:
         specifier: 10.7.1
         version: 10.7.1(postcss@8.5.34)
@@ -34,16 +34,16 @@ importers:
         version: 3.10.2
       prettier-plugin-svelte:
         specifier: 4.2.0
-        version: 4.2.0(prettier@3.10.2)(svelte@5.60.1)
+        version: 4.2.0(prettier@3.10.2)(svelte@5.60.2)
       prettier-plugin-tailwindcss:
         specifier: 0.8.1
-        version: 0.8.1(prettier-plugin-svelte@4.2.0(prettier@3.10.2)(svelte@5.60.1))(prettier@3.10.2)
+        version: 0.8.1(prettier-plugin-svelte@4.2.0(prettier@3.10.2)(svelte@5.60.2))(prettier@3.10.2)
       proto-tailwindcss-clrs:
-        specifier: 0.0.590
-        version: 0.0.590
+        specifier: 0.0.591
+        version: 0.0.591
       svelte:
-        specifier: 5.60.1
-        version: 5.60.1
+        specifier: 5.60.2
+        version: 5.60.2
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -278,8 +278,8 @@ packages:
     resolution: {integrity: sha512-8L3d5HaKt6/wnWKRtwmJu7qrLM6YiGb6mxktIFfgjQzQzIAR5vAZdHioZv/252Pp4SN/xu47oxe7RlwoZzWTTA==}
     engines: {node: '>=18'}
 
-  electron-to-chromium@1.5.497:
-    resolution: {integrity: sha512-6AOdatCqk0KqRbYrO2+ZfyE6I4ukT07lGc0uXBPapvIg4vZ00hg+8kdO19nL7PVfS2pQBTb9yzdt1efkz02vvw==}
+  electron-to-chromium@1.5.499:
+    resolution: {integrity: sha512-KL/e9LV9Mob963lR3AGbdrOT5YhPpCLu/0cnZe0MQrFxo7mwOyLxNab48rqRNxSF9U4UAZnz/uzlhwP8dGGv7g==}
 
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
@@ -524,8 +524,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.590:
-    resolution: {integrity: sha512-m/DZzcPkQiUDgLZfvdBgqc6DHNDjFAfYhAKpdIr9d+GXBNlrdRXNvRUDKuIFPLuLoPB30b95DbdrI2IHm7JfdQ==}
+  proto-tailwindcss-clrs@0.0.591:
+    resolution: {integrity: sha512-WabFx4poWOEPX+kh2zFcqtktRqeZgEPZwJXD8njFJiWVnyi4OtN6YRm+VnE/pCk2kCe7SiBpjEmnFIeqLe6RBw==}
     engines: {node: '>=18'}
 
   quansync@1.0.0:
@@ -563,8 +563,8 @@ packages:
     resolution: {integrity: sha512-/zyImLdxhdygBIaVX0xTlQhKaCDLCrm665aqHk8xqK/Pa6k61fL6gwQGQq1k31yNyz6x55PppQgF2DMyPQa5xw==}
     engines: {node: '>=22'}
 
-  svelte@5.60.1:
-    resolution: {integrity: sha512-wQ9xYVUpR7d0tsFkpX1CZ+FlHGA9JItXDjtx2aJwnrVbav5RyGciZuN+RsdKSMrRnUIVRUH7X83sqYBW/yFZJQ==}
+  svelte@5.60.2:
+    resolution: {integrity: sha512-AlsscDbX17QNh1MV4ZO/7a8XpjDrWTDX8Wv3QjHzFATvC7NL+z/PRvu0poBAkVZe8dvpvieGBqcJio7aopkh0A==}
     engines: {node: '>=18'}
 
   tailwindcss@4.3.5:
@@ -767,10 +767,10 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))':
+  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       obug: 3.0.0
-      svelte: 5.60.1
+      svelte: 5.60.2
       vite: 8.4.1(jiti@2.7.0)(yaml@2.9.1)
       vitefu: 1.1.4(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
 
@@ -803,7 +803,7 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.41
       caniuse-lite: 1.0.30001829
-      electron-to-chromium: 1.5.497
+      electron-to-chromium: 1.5.499
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -848,7 +848,7 @@ snapshots:
 
   devalue@6.0.4: {}
 
-  electron-to-chromium@1.5.497: {}
+  electron-to-chromium@1.5.499: {}
 
   emoji-regex@10.6.0: {}
 
@@ -965,20 +965,20 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  prettier-plugin-svelte@4.2.0(prettier@3.10.2)(svelte@5.60.1):
+  prettier-plugin-svelte@4.2.0(prettier@3.10.2)(svelte@5.60.2):
     dependencies:
       prettier: 3.10.2
-      svelte: 5.60.1
+      svelte: 5.60.2
 
-  prettier-plugin-tailwindcss@0.8.1(prettier-plugin-svelte@4.2.0(prettier@3.10.2)(svelte@5.60.1))(prettier@3.10.2):
+  prettier-plugin-tailwindcss@0.8.1(prettier-plugin-svelte@4.2.0(prettier@3.10.2)(svelte@5.60.2))(prettier@3.10.2):
     dependencies:
       prettier: 3.10.2
     optionalDependencies:
-      prettier-plugin-svelte: 4.2.0(prettier@3.10.2)(svelte@5.60.1)
+      prettier-plugin-svelte: 4.2.0(prettier@3.10.2)(svelte@5.60.2)
 
   prettier@3.10.2: {}
 
-  proto-tailwindcss-clrs@0.0.590: {}
+  proto-tailwindcss-clrs@0.0.591: {}
 
   quansync@1.0.0: {}
 
@@ -1029,7 +1029,7 @@ snapshots:
 
   supports-color@11.0.0: {}
 
-  svelte@5.60.1:
+  svelte@5.60.2:
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0

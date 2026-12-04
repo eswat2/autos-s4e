@@ -8,6 +8,5 @@ allowBuilds:
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
-  - '@sveltejs/vite-plugin-svelte@7.3.3'
-  - prettier@3.10.2
-  - svelte@5.60.1
+  - proto-tailwindcss-clrs@0.0.591
+  - svelte@5.60.2
