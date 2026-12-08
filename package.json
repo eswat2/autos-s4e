@@ -36,10 +36,10 @@
     "prettier": "3.10.2",
     "prettier-plugin-svelte": "4.2.0",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "proto-tailwindcss-clrs": "0.0.591",
+    "proto-tailwindcss-clrs": "0.0.592",
     "svelte": "5.60.2",
     "tailwindcss": "4.3.5",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "yoctocolors": "2.2.0"
   }
 }
