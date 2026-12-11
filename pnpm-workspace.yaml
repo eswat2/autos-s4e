@@ -8,4 +8,5 @@ allowBuilds:
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
-  - proto-tailwindcss-clrs@0.0.593
+  - postcss@8.5.35
+  - proto-tailwindcss-clrs@0.0.594
