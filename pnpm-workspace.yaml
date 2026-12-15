@@ -8,6 +8,6 @@ allowBuilds:
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
-  - prettier@3.10.3
-  - proto-tailwindcss-clrs@0.0.595
-  - vite@8.4.3
+  - proto-tailwindcss-clrs@0.0.596
+  - svelte@5.61.1
+  - vite@8.4.4
