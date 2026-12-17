@@ -39,8 +39,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.61.1))(prettier@3.10.3)
       proto-tailwindcss-clrs:
-        specifier: 0.0.597
-        version: 0.0.597
+        specifier: 0.0.598
+        version: 0.0.598
       svelte:
         specifier: 5.61.1
         version: 5.61.1
@@ -278,8 +278,8 @@ packages:
     resolution: {integrity: sha512-8L3d5HaKt6/wnWKRtwmJu7qrLM6YiGb6mxktIFfgjQzQzIAR5vAZdHioZv/252Pp4SN/xu47oxe7RlwoZzWTTA==}
     engines: {node: '>=18'}
 
-  electron-to-chromium@1.5.508:
-    resolution: {integrity: sha512-DfBuqAC5g5yYB89ZFtyngJbzHHFyM2+P5llLo8NqgMxPAAtbCrZ5JMOu/Jb9Xc8iiXfymzyrz8j7xfM4Zj4JVA==}
+  electron-to-chromium@1.5.509:
+    resolution: {integrity: sha512-p8zAumtCz6co5gn5GYkHl5F490LuFCbbq6ZSOicjuLN3p8O9fGHRdUCDzn7z3bO9Y59BIqYwx1BMqrMI1sQhfg==}
 
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
@@ -524,8 +524,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.597:
-    resolution: {integrity: sha512-jNHxC18+5G+fhrStAbCga741RTFrfzmc8NHS8HfWJ8rlztrAz6JpMSMTshYoy3VS5szCy0qFMTVKeO7gjspgIg==}
+  proto-tailwindcss-clrs@0.0.598:
+    resolution: {integrity: sha512-qw1HRGyHdjA6sL3OPc3isORk3zfGtRH70HL9jELwM4CtCOwdgRXbkrTOYrpPPWxad+FRtGPCNQ2AdbghwJ5SnA==}
     engines: {node: '>=18'}
 
   quansync@1.0.0:
@@ -803,7 +803,7 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.44
       caniuse-lite: 1.0.30001834
-      electron-to-chromium: 1.5.508
+      electron-to-chromium: 1.5.509
       node-releases: 2.0.69
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
@@ -848,7 +848,7 @@ snapshots:
 
   devalue@6.0.4: {}
 
-  electron-to-chromium@1.5.508: {}
+  electron-to-chromium@1.5.509: {}
 
   emoji-regex@10.6.0: {}
 
@@ -978,7 +978,7 @@ snapshots:
 
   prettier@3.10.3: {}
 
-  proto-tailwindcss-clrs@0.0.597: {}
+  proto-tailwindcss-clrs@0.0.598: {}
 
   quansync@1.0.0: {}
 
