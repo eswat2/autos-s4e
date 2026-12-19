@@ -1,5 +1,5 @@
 <script>
-  export let dealer = undefined;
+  let { dealer = undefined } = $props();
 </script>
 
 <div

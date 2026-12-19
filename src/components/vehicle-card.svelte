@@ -1,7 +1,7 @@
 <script>
   import { tw } from '../utils';
 
-  export let value = undefined;
+  let { value = undefined } = $props();
 
   const dict = {
     'citroën': 'citroen',

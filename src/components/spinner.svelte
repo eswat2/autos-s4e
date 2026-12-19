@@ -1,7 +1,13 @@
 <script>
-  export let hex = 'currentColor';
-  export let label = 'loading...';
-  export let size = 24;
+  /**
+   * @typedef {Object} Props
+   * @property {string} [hex]
+   * @property {string} [label]
+   * @property {number} [size]
+   */
+
+  /** @type {Props} */
+  let { hex = 'currentColor', label = 'loading...', size = 24 } = $props();
 </script>
 
 <svg

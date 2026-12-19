@@ -1,7 +1,7 @@
 <script>
   import VehicleCard from './vehicle-card.svelte';
 
-  export let list = [];
+  let { list = [] } = $props();
 </script>
 
 {#if list && list.length > 0}
