@@ -9,3 +9,4 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - proto-tailwindcss-clrs@0.0.600
+  - svelte@5.62.0
