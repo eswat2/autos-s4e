@@ -9,5 +9,4 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - '@sveltejs/vite-plugin-svelte@7.4.0'
-  - proto-tailwindcss-clrs@0.0.602
-  - vite@8.4.5
+  - proto-tailwindcss-clrs@0.0.603

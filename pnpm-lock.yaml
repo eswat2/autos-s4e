@@ -39,8 +39,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.63.0))(prettier@3.10.3)
       proto-tailwindcss-clrs:
-        specifier: 0.0.602
-        version: 0.0.602
+        specifier: 0.0.603
+        version: 0.0.603
       svelte:
         specifier: 5.63.0
         version: 5.63.0
@@ -520,8 +520,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.602:
-    resolution: {integrity: sha512-v2iOgq4yhcmD3CpIAHJpXpWAAqugyq29kLnAauHKadNVpf4gKBUpc7KQusYbROjA+lmoRNC1+cps827Ml0Bjag==}
+  proto-tailwindcss-clrs@0.0.603:
+    resolution: {integrity: sha512-GvbNNFg0xV8kTfmXn3pj5UNhWd829jDjG5Eup4yo3oVObpDWgPht+hriWp5rTWuzlaR+7NJ6e4a5a02eTxBGSQ==}
     engines: {node: '>=18'}
 
   quansync@1.0.0:
@@ -972,7 +972,7 @@ snapshots:
 
   prettier@3.10.3: {}
 
-  proto-tailwindcss-clrs@0.0.602: {}
+  proto-tailwindcss-clrs@0.0.603: {}
 
   quansync@1.0.0: {}
 
