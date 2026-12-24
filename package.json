@@ -39,7 +39,7 @@
     "proto-tailwindcss-clrs": "0.0.603",
     "svelte": "5.63.0",
     "tailwindcss": "4.3.5",
-    "vite": "8.4.5",
+    "vite": "8.4.6",
     "yoctocolors": "2.2.0"
   }
 }
