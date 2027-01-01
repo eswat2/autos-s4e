@@ -1,73 +1,62 @@
-import { writable, get } from 'svelte/store';
 import FetchQL from 'fetchql';
 import { bag, DATA, PICK } from './bag';
 
 // --------------------------------------------------------[ mutable store ]
 
-const storeDef = {
+// NOTE:  modules can't export a $state variable that gets reassigned, so
+// everything lives on one object.  read it as state.list, never destructured,
+// or the components won't update...
+const state = $state({
   loading: false,
   error: undefined,
   id: undefined,
   list: [],
   pick: 0,
   dealer: undefined,
-};
-
-const createStore = def => {
-  const keys = Object.keys(def);
-  const state = {};
-  keys.map(key => {
-    state[key] = writable(def[key]);
-  });
-  return state;
-};
-
-const state = createStore(storeDef);
+});
 
 // --------------------------------------------------------[ utility ]
 
 const clearStore = (loading = false) => {
-  state.loading.set(loading);
-  state.error.set(undefined);
-  state.pick.set(0);
-  state.id.set(undefined);
-  state.list.set([]);
-  state.dealer.set(undefined);
+  state.loading = loading;
+  state.error = undefined;
+  state.pick = 0;
+  state.id = undefined;
+  state.list = [];
+  state.dealer = undefined;
 };
 
 // --------------------------------------------------------[ processing ]
 
 const processData = next => {
   if (next) {
-    const { pick, dealer, id, list, loading } = state;
-    const indx = get(pick);
+    const indx = state.pick;
 
     if (indx != undefined) {
-      dealer.set(next.list[indx]);
+      state.dealer = next.list[indx];
     } else {
-      dealer.set(undefined);
+      state.dealer = undefined;
     }
 
-    id.set(next.id);
-    list.set(next.list);
-    loading.set(false);
+    state.id = next.id;
+    state.list = next.list;
+    state.loading = false;
   } else {
-    id.set(undefined);
-    list.set([]);
-    loading.set(false);
+    state.id = undefined;
+    state.list = [];
+    state.loading = false;
   }
 };
 
 const processPick = next => {
-  const { list, pick, dealer } = state;
-  const dealers = get(list);
+  const dealers = state.list;
 
   if (dealers && next !== undefined) {
-    pick.set(next);
-    dealer.set(dealers[next]);
+    state.pick = next;
+    state.dealer = dealers[next];
   } else {
-    pick.set(0);
-    dealer.set(undefined);
+    state.pick = 0;
+    state.dealer = undefined;
   }
 };
 

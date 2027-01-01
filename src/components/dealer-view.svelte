@@ -2,16 +2,14 @@
   import DealerCard from './dealer-card.svelte';
   import VehicleList from './vehicle-list.svelte';
   import { state } from '../utils';
-
-  const { loading, dealer } = state;
 </script>
 
-{#if !$loading}
+{#if !state.loading}
   <div class="flex flex-col">
-    {#if $dealer}
-      <DealerCard dealer={$dealer} />
-      {#if $dealer.vehicles}
-        <VehicleList list={$dealer.vehicles} />
+    {#if state.dealer}
+      <DealerCard dealer={state.dealer} />
+      {#if state.dealer.vehicles}
+        <VehicleList list={state.dealer.vehicles} />
       {/if}
     {/if}
   </div>

@@ -5,8 +5,6 @@
   import ToolBar from './toolbar.svelte';
   import DealerView from './dealer-view.svelte';
   import { state, tw } from '../utils';
-
-  const { loading } = state;
 </script>
 
 <main class="ds1-main">
@@ -21,7 +19,7 @@
     Auto Dealers
   </h1>
   <ToolBar />
-  {#if !$loading}
+  {#if !state.loading}
     <hr
       class={tw(
         'mt-4 mr-0 mb-4 ml-0',
